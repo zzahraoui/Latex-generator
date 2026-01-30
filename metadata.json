@@ -1,0 +1,5 @@
+{
+  "name": "PFE LaTeX Generator",
+  "description": "A platform to automatically generate strict academic LaTeX templates for PFE reports based on student input, compliant with ENSAO standards.",
+  "requestFramePermissions": []
+}
